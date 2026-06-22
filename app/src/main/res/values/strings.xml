@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Auto USSD Dialer</string>
+    <string name="accessibility_service_description">Allows the Auto USSD Dialer to automatically dismiss USSD response dialogs</string>
+    <string name="status_idle">Idle</string>
+    <string name="status_running">Running</string>
+    <string name="status_stopped">Stopped</string>
+    <string name="perm_call_phone">Phone call permission is required to dial USSD codes</string>
+    <string name="no_codes_enabled">No enabled USSD codes. Add and enable at least one.</string>
+    <string name="enter_ussd_code">Please enter a USSD code</string>
+    <string name="label_hint">Label (e.g. Check Balance)</string>
+    <string name="ussd_hint">USSD Code (e.g. *123#)</string>
+    <string name="interval_hint">Interval between dials (seconds)</string>
+</resources>
